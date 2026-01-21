@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creating your grid in CSS</title>
+    <style>
+      body {
+        font-size: "Arial";
+      }
+      .container {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+      }
+      .container > div{
+        border-radius: 5px;
+        padding : 10px;
+        background-color: aquamarine;
+        border: 2px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div>One</div>
+      <div>Two</div>
+      <div>Three</div>
+      <div>Four</div>
+      <div>Five</div>
+      <div>Six</div>
+      <div>Seven</div>
+    </div>
+  </body>
+</html>
